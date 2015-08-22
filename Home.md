@@ -19,7 +19,6 @@
         <!-- Import custom CSS -->
         <link rel="stylesheet" href="css/custom.css" />
         
-        ichsidhsdajnfsdoio
     </head>
     <body>
     
